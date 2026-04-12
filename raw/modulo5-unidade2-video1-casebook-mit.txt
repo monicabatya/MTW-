@@ -1,0 +1,115 @@
+Módulo 5 Unidade 2 Transcrição do Vídeo 1 do Casebook
+THOMAS MALONE: Falamos muito neste curso sobre os aspectos técnicos da IA, o
+aspectos do negócio, as implicações estratégicas, o que isso significa para o futuro do trabalho e
+emprego. Mas a IA é uma tecnologia que também levanta uma série de questões éticas. Então falar
+sobre essas questões éticas, temos o professor Iyad Rahwan do MIT. Ele vai falar sobre isso em
+duas partes. Em primeiro lugar, sobre por que as empresas devem se preocupar com a ética em primeiro lugar, e
+segundo, um estudo de caso sobre a ética dos veículos autônomos.
+IYAD RAHWAN: Então, hoje vou falar sobre ética e inteligência artificial. A ética é o
+princípios morais que regem o comportamento de uma pessoa ou a condução de qualquer atividade. E de
+claro, tradicionalmente se aplica a seres humanos, mas agora temos novos tipos de atores
+no mundo - máquinas inteligentes. Então, por que as empresas deveriam se preocupar com a ética da IA?
+Bem, o quadro geral é que a IA trará muitos benefícios para a sociedade e para os consumidores
+e negócios semelhantes, de recomendações de melhor qualidade para carros mais seguros, melhores médicos
+diagnóstico e uma série de outros benefícios. Mas a tecnologia de IA também aumenta os riscos de
+as pessoas estão preocupadas, desde algoritmos de filtragem de notícias e nos colocando em bolhas
+a notícias falsas e correspondência injusta de empregos ou parceiros românticos, por exemplo.
+Portanto, a questão que enfrentamos hoje como sociedade é: como podemos equilibrar os riscos e
+Os benefícios? E a maneira como as pessoas têm pensado sobre esses problemas até agora é
+que, bem, se você está preocupado com o que a máquina pode fazer, e que ela pode se comportar mal,
+então você só precisa colocar um humano no circuito.
+Portanto, o humano no circuito pode ser considerado um ser humano que opera como parte dos sistemas
+operação, e monitora-o em caso de mau comportamento, e é capaz de intervir em tais casos.
+Então, se pegarmos este pequeno desenho de robô que desenhei para representar essas máquinas inteligentes,
+seja um robô físico ou um algoritmo, um software em algum lugar, então a ideia
+de um humano no loop pode ser resumido neste desenho, em que a máquina é
+executando uma determinada função, por exemplo, é um piloto automático pilotando um avião, e há um
+humano que está realizando supervisão - por exemplo, o piloto humano na cabine. E em
+neste caso, como você pode ver, todos os stakeholders envolvidos têm o mesmo objetivo. Então, nós classificamos
+de concordar que todos nós queremos ir de A para B o mais rápido e seguro possível, e de uma maneira
+não há nada de controverso nesta situação.
+Mas acho que o que está acontecendo mais recentemente é que os sistemas de IA têm comportamento cujo
+conseqüência impõe externalidades a outras partes interessadas. Então, conforme adotamos a tecnologia de IA
+de forma mais ampla, teremos situações em que diferentes partes interessadas têm diferentes
+preferências sobre os tipos de objetivos que o sistema deve atingir, ou os tipos de
+restrições que devem ser impostas ao comportamento do sistema. Então, alguém pode se importar
+mais sobre justiça, outra pessoa pode se preocupar com a segurança, e outra pessoa, novamente,
+pode se preocupar com a eficiência.
+E então o problema aqui para nós é, como nós, como sociedade, nos decidimos e
+concordar sobre o que as máquinas devem fazer antes de garantirmos que o ser humano seja capaz de regular
+isto? Então, o que acontece neste caso é que passamos dessa ideia de humano no laço para
+algo que chamo de sociedade no circuito. Então você pode pensar na sociedade em movimento como humana
+na supervisão do circuito sobre um sistema inteligente combinado com um contrato social que
+determina o que a sociedade gostaria que este sistema cumprisse.
+Agora, como podemos negociar e fazer cumprir esse tipo de novo contrato social? Você pode chamá-lo de
+contrato social algorítmico. Bem, para responder a esta pergunta, precisamos primeiro explorar o que
+as coisas regulam o comportamento em primeiro lugar. E não é apenas a lei.
+Cerca de 20 anos atrás, o jurista Larry Lessig, que agora mora em Harvard, escreveu um
+livro influente em que classificou as forças que regulam a sociedade, ou regulam o
+comportamento de um ser humano individual, em quatro classes principais. E você pode ver aqui que
+as forças regulatórias não são apenas a lei e as coisas que o governo pode fazer e fazer cumprir
+por meio de sanções, mas também são as normas, são as expectativas de outras pessoas no
+comunidade sobre nossos comportamentos que restringem nosso comportamento. Forças de mercado e indústria
+os padrões obviamente também são outra restrição ao nosso comportamento. E finalmente, é o
+arquitetura dos sistemas que construímos, bem como o ambiente, o físico
+ambiente e o ambiente de informação em que vivemos. Todas essas forças moldam nosso
+comportamento e restringi-lo de alguma forma.
+Agora, o que é interessante é que o que está acontecendo agora é que temos máquinas que
+precisam regulamentar, e acho que teremos que pensar sobre a regulamentação deles também em termos desses
+quatro forças. Então, essas máquinas podem ser um robô humanóide, ou algum tipo de robô físico,
+ou podem ser algoritmos negociando em um mercado online, comprando e vendendo ações, ou pode
+ser um veículo autônomo que movimenta duas toneladas de metal em um ambiente urbano.
+Regular os sistemas de IA não é, de muitas maneiras, nada novo. É muito semelhante à forma como temos
+produtos regulamentados o tempo todo. Por exemplo, em produtos de consumo, temos segurança
+padrões, temos leis de responsabilidade que determinam quem é o culpado e quem é o responsável por algo
+der errado, e também temos as expectativas do consumidor sobre como o produto deve
+função.
+Mas, de maneiras curiosas, regular os sistemas de IA também é diferente. É um pouco mais como regular
+comportamento humano. E a razão é porque esses novos sistemas não são apenas ferramentas passivas.
+Eles exibem algum tipo de autonomia. Eles também têm intencionalidade neles. E finalmente,
+eles podem se adaptar e aprender graças ao aprendizado de máquina.
+Para dar um exemplo do que isso significa é - torna um pouco difícil para nós
+regular o comportamento das máquinas e certificá-las em tempo de projeto. Então, isso torna difícil
+para que possamos pré-certificar as máquinas como sendo éticas, ou para garantir que elas nunca irão
+se comportar mal no mundo real. E a razão é que essas máquinas são adaptativas e
+eles podem aprender enquanto interagem com o mundo real. É parecido com a maneira que
+nós regulamos o comportamento humano. Você sabe, nós não abrimos os cérebros das pessoas e olhamos dentro
+seus cérebros e circuitos neurais para certificar que são boas pessoas, ou que nunca
+vai cometer crimes. Mas, em vez disso, definimos expectativas e, em seguida, observamos essas
+pessoas do mundo real e responsabilizá-las se se comportarem mal ou violarem nossas leis
+ou normas da comunidade e assim por diante.
+Outra maneira que as máquinas são um pouco diferentes dos humanos e tradicionais
+produtos passivos são o tipo de agência e experiência que eles têm, os tipos de mente
+que eles têm.
+Portanto, se classificarmos as mentes com base em duas dimensões principais - agência ou, digamos, autonomia,
+por um lado, e experiência, a capacidade de sentir dor, prazer e vergonha,
+e coisas assim - podemos ver que os humanos adultos estão no canto superior direito. Eles estão
+com alto grau de agência, eles também têm muita experiência. E isso afeta a maneira como nós
+regular um ser humano.
+Por outro lado, você pode ver que as máquinas são percebidas como tendo alto nível de agência, para
+em algum grau, mas com muito pouca experiência. E isso significa que não podemos regular um
+máquina, dando-lhe punição e recompensa da mesma forma que faria com uma
+humano. Não se preocupa com nossas normas. É apenas uma máquina. E o outro interessante
+observação aqui é que as máquinas vão ganhar mais autonomia e agência com o tempo,
+sem necessariamente ganhar mais capacidade de experimentar as coisas.
+Ok, então é importante que as máquinas tenham mentes. Eles não são como produtos passivos, não apenas
+porque eles se enquadram em uma parte diferente do espectro quando se trata de agência e
+experiência, mas também porque é difícil atribuir-lhes intencionalidade. Então, por exemplo, se
+você pensa na Comissão de Valores Mobiliários dos Estados Unidos, eles definem o mercado
+manipulação como conduta intencional destinada a enganar os investidores. O problema é,
+atribuir intenção, ou intencionalidade, a uma máquina que está aprendendo é muito difícil, porque
+não é fácil atribuir a intenção ao programador, porque a máquina tem realmente
+aprendeu novos tipos de comportamento, com base em sua experiência, por exemplo, no mercado.
+Então, para encerrar esta seção, uma das pré-condições para promover a confiança pública nos sistemas de IA
+e máquinas - precisamos entender as normas e expectativas emergentes em torno da IA
+sistemas, e talvez moldá-los. Também precisamos entender quais modelos mentais as pessoas
+temos de sistemas de IA. Como eles percebem suas mentes, como eles percebem e esperam
+Seu comportamento?
+E eu acho que isso é importante porque nos permitirá encorajar a adoção de métodos mais seguros
+tecnologias assim que estiverem disponíveis, superando os preconceitos de que as pessoas podem
+ter. E também nos ajudará a evitar o excesso de regulamentação da tecnologia, antecipando o
+tipos de reações que as pessoas podem ter a esses sistemas quando as coisas dão errado.
+THOMAS MALONE: Você entendeu todos os conceitos abordados neste vídeo? Se você
+gostaria de passar por qualquer uma das seções novamente, clique no botão relevante.
+© 2017 MIT Sloan & MIT CSAIL
+Todos os direitos reservados
