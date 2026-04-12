@@ -1,0 +1,23 @@
+Análise Diagnóstico INSS Scarcelli v2
+© Make The Way — Documento Confidencial — Página 27 de 35
+MAKE THE WAY | Make View™ — Reconciliação INSS Scarcelli
+Data: 9 de abril de 2026
+
+[Trecho extraído da Seção 11.3, páginas 27-28]
+
+(...) material de apoio e com participação técnica direta da equipe de análise.
+
+11.3. Impacto Técnico nos Parâmetros de Cálculo Make View
+
+Cada uma das cinco perguntas em branco produz um efeito direto e rastreável sobre os
+parâmetros de cálculo do diagnóstico Make View. A tabela abaixo correlaciona cada lacuna ao
+seu impacto técnico específico no relatório de reconciliação produzido nas seções 5 a 8 deste
+documento.
+
+Pergunta em branco | Parâmetro afetado no diagnóstico Make View
+---|---
+Levantamento prévio de créditos sobre verbas indenizatórias | Impede a apuração de sobreposição com a recuperação proposta. Sem saber se o cliente já se apropriou de créditos previamente, qualquer valor calculado pela Make View pode estar duplicado em parte do escopo. Afeta diretamente a memória de cálculo dos achados Tema 985 (terço de férias) e Tema 478 (13º indenizado).
+Verbas das quais a empresa já retirou incidência de INSS | Impede a verificação cruzada com o catálogo de rubricas S-1010. Se o cliente já corrigiu a classificação de alguma verba (codIncCP de 11 ou 12 para 00) no passado, o valor recuperável é menor que o calculado. A análise atual presume que nenhuma correção foi feita, o que pode superestimar a recuperação.
+Política de prêmios, gratificações e ajuda de custos pós-Reforma Trabalhista | Impede confirmação direta do item Gratificações de R$ 9.811 apontado no diagnóstico anterior (Seção 5.2 deste relatório). Sem saber se a empresa tem política formal pós-Lei 13.467/2017, não é possível classificar essas verbas como salariais ou indenizatórias com segurança jurídica.
+Parcelamento previdenciário em andamento | Impede análise de impacto cruzado com pleitos administrativos. Caso exista parcelamento ativo, a compensação via PER/DCOMP pode ter restrições operacionais. Afeta o roteiro de execução da Onda 6 do plano de ação.
+Início da entrega da DCTFWeb | Impede o cálculo correto da janela prescricional de cinco anos para fins de compensação administrativa. Empresas que migraram para DCTFWeb em datas distintas têm regimes de compensação diferentes para os períodos anteriores.

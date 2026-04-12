@@ -4,6 +4,26 @@
 
 ---
 
+## 2026-04-12 — Ingestão de analise-diagnostico-inss-scarcelli-v2.txt
+
+- **Páginas criadas**:
+  - `wiki/sources/analise-diagnostico-inss-scarcelli-v2.md`
+  - `wiki/entities/make-the-way.md`
+  - `wiki/entities/inss.md`
+  - `wiki/entities/scarcelli.md`
+  - `wiki/concepts/verbas-indenizatorias.md`
+  - `wiki/concepts/compensacao-per-dcomp.md`
+  - `wiki/concepts/s-1010-esocial.md`
+  - `wiki/concepts/dctfweb.md`
+  - `wiki/concepts/recuperacao-de-creditos-previdenciarios.md`
+  - `wiki/legislation/lei-13467-2017.md`
+  - `wiki/jurisprudence/tema-985-stf.md`
+  - `wiki/jurisprudence/tema-478-stf.md`
+- **Páginas atualizadas**: nenhuma
+- **Contradições encontradas**: nenhuma
+
+---
+
 ## 2026-04-12 — Ingestão de modulo5-unidade2-video1-casebook-mit.txt
 
 - **Páginas criadas**:
