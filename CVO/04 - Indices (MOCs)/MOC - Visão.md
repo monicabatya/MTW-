@@ -18,10 +18,12 @@ Mapa central do papel do Chief Visionary Officer: articular, sustentar e comunic
 - O que diferencia uma visão inspiradora de uma aspiração vaga?
 
 ## Notas nucleares
-- [[ ]]
+- [[Visão se mede pela capacidade de gerar decisões consistentes sem consulta]]
+- [[A diferença entre previsão e visão é a agência]]
 
 ## Notas periféricas
-- [[ ]]
+- [[Liderança visionária se mede pela multiplicação de outros líderes visionários]]
+- [[Visões sobrevivem à prova da repetição, não à prova da lógica]]
 
 ## MOCs vizinhos
 - [[MOC - Estratégia]]

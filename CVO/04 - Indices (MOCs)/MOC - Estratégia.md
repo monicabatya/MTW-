@@ -24,7 +24,12 @@ Como a visão se traduz em escolhas deliberadas: onde jogar, como vencer, o que 
 - Blue Ocean Strategy
 
 ## Notas nucleares
-- [[ ]]
+- [[Estratégia é definida mais pelo que se recusa fazer do que pelo que se faz]]
+- [[Horizontes temporais distintos exigem estruturas decisórias distintas]]
+
+## Notas periféricas
+- [[Inovação disruptiva começa em mercados desprezados pelo incumbente]]
+- [[Sinais fracos tornam-se óbvios depois que o custo de agir já subiu]]
 
 ## MOCs vizinhos
 - [[MOC - Visão]]

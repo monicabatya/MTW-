@@ -30,7 +30,12 @@ Leitura de sinais de longo prazo: tecnológicos, demográficos, culturais, econ�
 - Wild cards e cisnes negros (Taleb)
 
 ## Notas nucleares
-- [[ ]]
+- [[Sinais fracos tornam-se óbvios depois que o custo de agir já subiu]]
+- [[Tendências se distinguem de modas pela inércia estrutural que mobilizam]]
+
+## Notas periféricas
+- [[A diferença entre previsão e visão é a agência]]
+- [[Inovação disruptiva começa em mercados desprezados pelo incumbente]]
 
 ## MOCs vizinhos
 - [[MOC - Visão]]

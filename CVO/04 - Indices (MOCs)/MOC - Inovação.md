@@ -24,7 +24,12 @@ Como criar condições para o novo emergir: cultura, processos, portfólios e ap
 - Jobs to be Done
 
 ## Notas nucleares
-- [[ ]]
+- [[Inovação disruptiva começa em mercados desprezados pelo incumbente]]
+- [[A taxa de falha aceitável revela a ambição real de inovação]]
+
+## Notas periféricas
+- [[Horizontes temporais distintos exigem estruturas decisórias distintas]]
+- [[Tendências se distinguem de modas pela inércia estrutural que mobilizam]]
 
 ## MOCs vizinhos
 - [[MOC - Estratégia]]

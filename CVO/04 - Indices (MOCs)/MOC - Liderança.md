@@ -24,7 +24,12 @@ A prática de liderar com visão: como o CVO influencia cultura, decisões e com
 - Multipliers (Wiseman)
 
 ## Notas nucleares
-- [[ ]]
+- [[Alinhamento sem consenso é função de narrativa, não de autoridade]]
+- [[Liderança visionária se mede pela multiplicação de outros líderes visionários]]
+
+## Notas periféricas
+- [[A taxa de falha aceitável revela a ambição real de inovação]]
+- [[Metáforas estruturam decisões antes de estruturarem palavras]]
 
 ## MOCs vizinhos
 - [[MOC - Visão]]

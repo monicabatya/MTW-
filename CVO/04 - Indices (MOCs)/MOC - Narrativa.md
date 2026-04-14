@@ -24,7 +24,11 @@ Visão só existe socialmente quando é narrada. Este mapa reúne ideias sobre c
 - Made to Stick (Heath & Heath)
 
 ## Notas nucleares
-- [[ ]]
+- [[Visões sobrevivem à prova da repetição, não à prova da lógica]]
+- [[Metáforas estruturam decisões antes de estruturarem palavras]]
+
+## Notas periféricas
+- [[Alinhamento sem consenso é função de narrativa, não de autoridade]]
 
 ## MOCs vizinhos
 - [[MOC - Visão]]
